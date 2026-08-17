@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Cormorant Garamond', 'Georgia', serif;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-condensed: 'Bebas Neue', 'Oswald', ui-sans-serif, sans-serif;
+
+  --color-ink: #0A0A0A;
+  --color-charcoal: #121212;
+  --color-card: #1E1E1E;
+  --color-card-hover: #262626;
+  --color-gold: #C9A24B;
+  --color-gold-deep: #8C6A2F;
+  --color-gold-dim: #7A5C24;
+  --color-cream: #F5F1E8;
+  --color-cream-soft: #EAE3CD;
+  --color-stone: #8A8075;
+  --color-stone-dark: #5A5348;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #0A0A0A;
+  color: #F5F1E8;
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(201, 162, 75, 0.22);
+  color: #F5F1E8;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #0A0A0A; }
+::-webkit-scrollbar-thumb { background: #2A2A2A; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #C9A24B; }
+
+/* Entrance animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fadeUp 0.9s ease-out both;
+}
+
+/* Utilities */
+.text-gradient-gold {
+  background: linear-gradient(135deg, #C9A24B 0%, #8C6A2F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(201,162,75,0.35), rgba(201,162,75,0.7), rgba(201,162,75,0.35), transparent);
+}
+
+.gold-glow {
+  box-shadow: 0 0 40px -10px rgba(201,162,75,0.15);
+}
+
+.gold-glow-strong {
+  box-shadow: 0 0 60px -12px rgba(201,162,75,0.25), 0 0 120px -24px rgba(201,162,75,0.12);
+}
